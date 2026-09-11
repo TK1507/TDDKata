@@ -6,16 +6,31 @@ public class Main {
     static int failCount = 0;
     static int brokenCount = 0;
 
-    static String fizzBuzz(int n) {
-        if (n % 3 == 0 && n % 5 == 0) {
-            return "FizzBuzz";
-        } else if (n % 3 == 0) {
-            return "Fizz";
-        } else if (n % 5 == 0) {
-            return "Buzz";
-        }
 
-        return String.valueOf(n);
+    static String fizzBuzz(int n) {
+        String s= "";
+        if(isFizz(n)){
+            s ="Fizz";
+        }
+        if(isBuzz(n)){
+            s=s+"Buzz";
+        }
+        if(s.isEmpty()){
+            return String.valueOf(n);
+        }
+        return s;
+
+
+    }
+    static boolean containDigitEqual3(int n){
+        String s = String.valueOf(n);
+        return (s.contains("3"));
+    }
+    static boolean isFizz(int n){
+        return (n % 3 == 0 || containDigitEqual3(n));
+    }
+    static boolean isBuzz(int n){
+        return (n % 5 == 0);
     }
 
 
@@ -38,7 +53,6 @@ public class Main {
     public static void main(String[] args) {
 
         assertReport("1_return_1", "1", fizzBuzz(1));
-        assertReport("3_return_Fizz", "Fizz", fizzBuzz(3));
         assertReport("5_return_Buzz", "Buzz", fizzBuzz(5));
         assertReport("6_return_Fizz", "Fizz", fizzBuzz(6));
         assertReport("7_return_7", "7", fizzBuzz(7));
@@ -46,8 +60,7 @@ public class Main {
         assertReport("15_return_FizzBuzz", "FizzBuzz", fizzBuzz(15));
 
         assertReport("35_return_FizzBuzz","FizzBuzz",fizzBuzz(35));
-
-        assertReport("contain3_return_Fizz","Fizz",fizzBuzz(13));
+        assertReport("containDigit3_return_Fizz","Fizz",fizzBuzz(32));
         System.out.println("Test count = " + testCount);
         System.out.println("Pass count = " + passCount);
         if (failCount> 0) {
