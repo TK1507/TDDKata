@@ -40,8 +40,6 @@ public class Main {
             brokenCount++;
             System.out.println("testName = " + testName + " BROKEN because " + "Expected = null ");
         } else if (expected.equals(actual)) {
-
-            System.out.println(testName + " => " + "Pass");
             passCount++;
 
         } else {
@@ -61,8 +59,6 @@ public class Main {
 
         assertReport("35_return_FizzBuzz","FizzBuzz",fizzBuzz(35));
         assertReport("containDigit3_return_Fizz","Fizz",fizzBuzz(32));
-        System.out.println("Test count = " + testCount);
-        System.out.println("Pass count = " + passCount);
         if (failCount> 0) {
             System.out.println("\tFail count = " + failCount);
         }
