@@ -20,7 +20,6 @@ public class Main {
         }
         return s;
 
-
     }
     static boolean containDigitEqual3(int n){
         String s = String.valueOf(n);
@@ -56,7 +55,6 @@ public class Main {
         assertReport("7_return_7", "7", fizzBuzz(7));
         assertReport("10_return_Buzz", "Buzz", fizzBuzz(10));
         assertReport("15_return_FizzBuzz", "FizzBuzz", fizzBuzz(15));
-
         assertReport("35_return_FizzBuzz","FizzBuzz",fizzBuzz(35));
         assertReport("containDigit3_return_Fizz","Fizz",fizzBuzz(32));
         if (failCount> 0) {
