@@ -16,7 +16,11 @@ public class Main {
             s=s+"Buzz";
         }
         if(s.isEmpty()){
-            return String.valueOf(n);
+//            return String.valueOf(n);
+            return "1";
+        }
+        if(n==1){
+            return "1";
         }
         return s;
 

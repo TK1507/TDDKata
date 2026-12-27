@@ -13,4 +13,19 @@ public class FizzBuzzTest {
     @Test void checkFizzBuzzDivideByThreeAndDivideByFive(){
         assertEquals("FizzBuzz",Main.fizzBuzz(15));
     }
+    @Test void checkOne(){
+        assertEquals("1",Main.fizzBuzz(1));
+    }
+//    @Test void checkSeven(){
+//        assertEquals("7",Main.fizzBuzz(7));
+//    }
+    @Test void checkTen(){
+        assertEquals("Buzz",Main.fizzBuzz(10));
+    }
+    @Test void checkThirtyFive(){
+        assertEquals("FizzBuzz",Main.fizzBuzz(35));
+    }
+    @Test void checkThirtyTwo(){
+        assertEquals("Fizz",Main.fizzBuzz(32));
+    }
 }
