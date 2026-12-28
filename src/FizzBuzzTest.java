@@ -16,6 +16,9 @@ public class FizzBuzzTest {
     @Test void checkOne(){
         assertEquals("1",Main.fizzBuzz(1));
     }
+    @Test void checkSixDividedByThree(){
+        assertEquals("Fizz",Main.fizzBuzz(6));
+    }
     @Test void checkSeven(){
         assertEquals("7",Main.fizzBuzz(7));
     }
