@@ -16,9 +16,9 @@ public class FizzBuzzTest {
     @Test void checkOne(){
         assertEquals("1",Main.fizzBuzz(1));
     }
-//    @Test void checkSeven(){
-//        assertEquals("7",Main.fizzBuzz(7));
-//    }
+    @Test void checkSeven(){
+        assertEquals("7",Main.fizzBuzz(7));
+    }
     @Test void checkTen(){
         assertEquals("Buzz",Main.fizzBuzz(10));
     }
