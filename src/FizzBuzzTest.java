@@ -31,4 +31,8 @@ public class FizzBuzzTest {
     @Test void checkThirtyTwo(){
         assertEquals("Fizz",Main.fizzBuzz(32));
     }
+    @Test void checkContainThree(){
+        assertEquals("Fizz",Main.fizzBuzz(23));
+    }
+
 }
